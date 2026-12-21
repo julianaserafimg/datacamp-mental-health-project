@@ -12,10 +12,13 @@ The results showed that most international students stayed in the country for on
 The results are not conclusive because the number of students (count_int) who stayed longer than four years (stay) was relatively small.
 
 
-Variables Used
-Variable	Description
-stay	Length of stay in years.
-count_int	Number of international students.
-average_phq	Average depression score (PHQ-9).
-average_scs	Average social connectedness score (SCS).
-average_as	Average acculturative stress score (ASISS).
+
+
+Variables Used:
+
+
+stay	(Length of stay in years)
+count_int	(Number of international students).
+average_phq	(Average depression score (PHQ-9).
+average_scs	(Average social connectedness score (SCS).)
+average_as	(Average acculturative stress score (ASISS).
