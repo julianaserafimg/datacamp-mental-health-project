@@ -1,6 +1,6 @@
 # datacamp-mental-health-project
 datacamp project - basic SQL
-Neste projeto, utilizei SQL para analisar a saúde mental de estudantes internacionais. Neste projeto, utilizei SQL para analisar a saúde mental de estudantes internacionais.
+Neste projeto, utilizei SQL para analisar a saúde mental de estudantes internacionais. 
 Meu objetivo foi entender a relação entre o tempo de permanência no exterior e os níveis de depressão, conexão social e estresse cultural.
 Filtrei os dados dos estudantes internacionais e calculei as médias de cada indicador por tempo de permanência.
 O projeto me ajudou a praticar consultas SQL e a interpretar resultados de uma análise de dados.
