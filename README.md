@@ -12,7 +12,7 @@ Os resultados não são conclusivos porque o número de estudantes (count_int) q
 Utilizei as informações pedidas e fornecidas pelo Datacamp.
 
 VARIÁVEIS DA TABELA:
-inter_dom: diz se o estudante é internacional ou doméstico. Filtrei com WHERE inter_dom = 'Inter'.
+inter_dom: diz se o estudante é internacional ou nao. Filtrei com WHERE inter_dom = 'Inter'.
 stay: há quantos anos o estudante internacional está no país -> necessária para formar grupos.
 todep: pontuação total de depressão de cada estudante, medida pelo PHQ-9.
 tosc: pontuação total de conexão social de cada estudante.
